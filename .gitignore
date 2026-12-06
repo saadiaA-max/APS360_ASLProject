@@ -25,3 +25,6 @@ checkpoints/
 .DS_Store
 Thumbs.db
 models/
+results/misclassified_*/
+report_figures/
+word_lists/words_alpha.txt
